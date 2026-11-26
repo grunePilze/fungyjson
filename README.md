@@ -1,2 +1,2 @@
-# uglyjson
-uglyjson for c or c++, MPL
+# fungyjson
+fungyjson for c or c++, MPL
